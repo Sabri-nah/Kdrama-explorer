@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Contact — K-Drama Universe</title>
+		<link rel="stylesheet" href="../css/style_contact.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+	<body>
+		<header>
+			<h1 id="haut">Contactez-moi</h1>
+			<nav>
+				<ul>
+					<li><a href="accueil.html">Accueil</a></li>
+					<li><a href="favoris.html">Mes favoris</a></li>
+					<li><a href="recommandation.html">Recommandations</a></li>
+					<li><a href="cv.html">Mon CV</a></li>
+					<li><a href="contact.html" class="active">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<section class="contacts">
+				<h2>💌 Envoyez-moi un message !</h2>
+				<p class="intro">
+					Vous pouvez remplir ce formulaire pour me laisser un message. Les champs nom, email et numéro sont obligatoires.
+				</p>
+				<form class="formulaire">
+					<label for="nom">Nom & Prénom*</label>
+					<input type="text" id="nom" name="nom" placeholder="Votre nom complet" required>
+
+					<label for="email">Adresse Email*</label>
+					<input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+
+					<label for="numero">Numéro de téléphone*</label>
+					<input type="tel" id="numero" name="numero" placeholder="+33 6 12 34 56 78" required>
+
+					<label for="objet">Objet</label>
+					<input type="text" id="objet" name="objet" placeholder="Objet du message">
+
+					<label for="message">Message</label>
+					<textarea id="message" name="message" placeholder="Votre message..." rows="5"></textarea>
+					
+					<label>Avez-vous trouvé votre bonheur ?*</label>
+					<div class="checkbox">
+						<label><input type="radio" name="bonheur" value="oui" required> Oui</label>
+						<label><input type="radio" name="bonheur" value="non"> Non</label>
+						<label><input type="radio" name="bonheur" value="hesite"> J’hésite</label>
+					</div>
+
+					<label>Votre niveau de fan de K-Dramas :</label>
+					<select name="choix">
+						<option value="">-- Choisissez --</option>
+						<option value="fan">Fan</option>
+						<option value="superfan">Superfan</option>
+						<option value="nouveau">Vient de découvrir</option>
+						<option value="interesse">Intéressé(e)</option>
+					</select>
+
+					<button type="submit">Envoyer</button>
+				</form>
+			</section>
+		</main>
+
+		<footer>
+			<p>© 2025 K-Drama Universe | Créé avec amour par Sabrinah.</p>
+			<p id="fin"><em>Mini-projet actuel :</em> Création d’un site web informatif dans le cadre du BUT Informatique.</p>
+			<img src="../images/logo.png" alt="Logo de l'IUT">
+		</footer>
+	</body>
+</html>

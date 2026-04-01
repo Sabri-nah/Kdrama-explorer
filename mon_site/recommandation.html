@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Recommandations — K-Drama Universe</title>
+		<link rel="stylesheet" href="../css/style_recommandation.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	</head>
+
+	<body>
+		<header>
+			<h1 id="haut">Mes Recommandations</h1>
+			<nav>
+				<ul>
+					<li><a href="accueil.html">Accueil</a></li>
+					<li><a href="favoris.html">Favoris</a></li>
+					<li><a href="recommandations.html" class="active">Recommandations</a></li>
+					<li><a href="cv.html">CV</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+		
+		<div class="categorie-menu">
+			<label for="categories">Explorer par catégorie :</label>
+			<select id="categories" onchange="scrollToCategory(this.value)">
+				<option value="">-- Choisissez une catégorie --</option>
+				<option value="romance">Romance</option>
+				<option value="comedie">Comédie</option>
+				<option value="thriller">Thriller</option>
+				<option value="drame">Drame</option>
+				<option value="horreur">Horreur</option>
+				<option value="famille">Famille</option>
+				<option value="action">Action</option>
+				<option value="judiciaire">Judiciaire</option>
+			</select>
+		</div>
+			
+		<main>
+			<p class="intro">
+				Je vous recommande tout d’abord mes favoris, bien évidemment, mais voici une sélection plus large de dramas que j’ai adorés et que je vous conseille selon vos envies ✨ ! Bon visionnage ;)
+			</p>
+
+			<section id="romance" class="categorie">
+				<h2>💞 Romance</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/romance1.jpg" alt="Extraordinary You">
+							<a href="https://www.youtube.com/watch?v=a_1Tf3Rhf6E" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.6 / 5 <em>(106)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>어쩌다 발견한 하루, Extraordinary You</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 32 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 12+</li>
+								<li><strong>Autres genres :</strong> Comédie, Fantastique, Jeunesse</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/extraordinary-you/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/romance2.jpg" alt="A Business Proposal">
+							<a href="https://www.youtube.com/watch?v=mh4R-WXRhQo" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+						<span>4.8 / 5 <em>(224)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>사내 맞선, A Business Proposal</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 12 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 13+</li>
+								<li><strong>Autres genres :</strong> Comédie, Drame</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/a-business-proposal/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="comedie" class="categorie">
+				<h2>😂 Comédie</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/comedie1.jpg" alt="The Legend of the Blue Sea">
+							<a href="https://www.youtube.com/watch?v=G_jt3EwBMwU" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(53)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>푸른 바다의 전설, The Legend of the Blue Sea</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 20 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 12+</li>
+								<li><strong>Autres genres :</strong> Drame, Fantastique, Romance</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/the-legend-of-the-blue-sea/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/comedie2.jpg" alt="I’m Not a Robot">
+							<a href="https://www.youtube.com/watch?v=6gVPM3dGVoU" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(50)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>로봇이 아니야, I’m Not a Robot</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 32 épisodes</li>
+								<li><strong>Durée :</strong> Environ 30min/épisode</li>
+								<li><strong>Âge conseillé :</strong> 10+</li>
+								<li><strong>Autres genres :</strong> Drame, Romance, Science-fiction</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/im-not-a-robot/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="famille" class="categorie">
+				<h2>👨‍👩‍👧‍👦 Famille</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/famille1.jpg" alt="The Good Bad Mother">
+							<a href="https://www.youtube.com/watch?v=wyk2FtMAXfY" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(45)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>나쁜엄마, The Good Bad Mother</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 14 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h10/épisode</li>
+								<li><strong>Âge conseillé :</strong> 12+</li>
+								<li><strong>Genres :</strong> Comédie, Drame, Vie quotidienne</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/the-good-bad-mother/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+					
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/famille2.jpg" alt="18 Again">
+							<a href="https://www.youtube.com/watch?v=neLAy_Gpc-Y" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.3 / 5 <em>(53)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>18 어게인, 18 Again</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 16 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 13+</li>
+								<li><strong>Genres :</strong> Drame, Fantastique, Romance, Vie quotidienne, Comédie</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/18-again/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="horreur" class="categorie">
+				<h2>👻 Horreur</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/horreur1.jpg" alt="Train to Busan">
+							<a href="https://www.youtube.com/watch?v=1ovgxN2VWNc" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+						<span>4.8 / 5 <em>(67)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>부산행, Train to Busan</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> Film, 2 saisons</li>
+								<li><strong>Durée :</strong> 1h58min</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Action, Thriller</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/train-to-busan/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+					
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/horreur2.jpg" alt="The Guest">
+							<a href="https://www.youtube.com/watch?v=LEJDvvJGIuI" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(22)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>손: The Guest, The Guest</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 16 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h20/épisode</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Mystère, Surnaturel, Thriller</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/the-guest/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="thriller" class="categorie">
+				<h2>🔪 Thriller</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/thriller1.jpg" alt="Forgotten">
+							<a href="https://www.youtube.com/watch?v=b4p92xc9r6g" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(29)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>기억의 밤, Forgotten</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> Film, 1 saison</li>
+								<li><strong>Durée :</strong> 1h48min</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Drame, Mystère, Psychologique</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/forgotten/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+					
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/thriller2.jpg" alt="Save Me">
+							<a href="https://www.youtube.com/watch?v=KAypzNa4Dzg&rco=1" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+						<span>4.8 / 5 <em>(57)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>구해줘, Save Me</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 16 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Action, Drame, Mystère</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/save-me/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="judiciaire" class="categorie">
+				<h2>⚖️ Judiciaire</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/judiciaire1.jpg" alt="Suspicious Partner">
+							<a href="https://www.youtube.com/watch?v=4HCRa8PPKGw" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.6 / 5 <em>(55)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>수상한 파트너, Suspicious Partner</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 40 épisodes</li>
+								<li><strong>Durée :</strong> Environ 32min/épisode</li>
+								<li><strong>Âge conseillé :</strong> 12+</li>
+								<li><strong>Genres :</strong> Comédie, Romance, Thriller</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/suspicious-partner/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+					
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/judiciaire2.jpg" alt="Juvenile Justice">
+							<a href="https://www.youtube.com/watch?v=pJpPCkFHitM" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+						<span>4.8 / 5 <em>(25)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>소년 심판, Juvenile Justice</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 10 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Drame</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/juvenile-justice/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="drame" class="categorie">
+				<h2>🎭 Drame</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/drame1.jpg" alt="Hope">
+							<a href="https://www.youtube.com/watch?v=WCkkwl-9bmw" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(22)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>소원, Hope</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> Film, 1 saison</li>
+								<li><strong>Durée :</strong> 2h03min</li>
+								<li><strong>Âge conseillé :</strong> 12+</li>
+								<li><strong>Genres :</strong> Psychologique, Vie quotidienne</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/hope/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+					
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/drame2.jpg" alt="Mr. Plankton">
+							<a href="https://www.youtube.com/watch?v=mt4wezFpLvA" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.6 / 5 <em>(53)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>Mr. 플랑크톤, Mr. Plankton</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 10 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h/épisode</li>
+								<li><strong>Âge conseillé :</strong> 12+</li>
+								<li><strong>Genres :</strong> Comédie, Romance</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/mr-plankton/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="action" class="categorie">
+				<h2>⚔️ Action</h2>
+				<div class="drama-grille">
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/action1.jpg" alt="Brave Citizen">
+							<a href="https://www.youtube.com/watch?v=1LinV73o7WM" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(138)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>용감한 시민, Brave Citizen</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> Film, 1 saison</li>
+								<li><strong>Durée :</strong> 1h52min</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Arts martiaux, Comédie, Drame</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/brave-citizen/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+					
+					<div class="drama-carte">
+						<div class="image">
+							<img src="../images/action2.jpg" alt="Snowdrop">
+							<a href="https://www.youtube.com/watch?v=HeIQjrZSbQA" target="_blank" class="bouton-play"><i class="fas fa-play"></i></a>
+					<div class="notation">
+						<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fa-regular fa-star"></i>
+						<span>4.7 / 5 <em>(76)</em></span>
+					</div>
+						</div>
+						<div class="infos">
+							<h3>설강화, Snowdrop</h3>
+							<ul class="details">
+								<li><strong>Saison & épisodes :</strong> 1 saison, 16 épisodes</li>
+								<li><strong>Durée :</strong> Environ 1h30/épisode</li>
+								<li><strong>Âge conseillé :</strong> 16+</li>
+								<li><strong>Genres :</strong> Drame, Mélodrame, Politique, Romance</li>
+							</ul>
+							<a href="https://voirdrama.org/drama/snowdrop/" target="_blank" class="bouton-lien">Voir le Drama</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<a href="#haut" class="bouton-suite">Retour en haut 🌸</a>
+		</main>
+
+		<footer>
+			<p>© 2025 K-Drama Universe | Créé avec amour par Sabrinah.</p>
+			<p id="fin"><em>Mini-projet actuel :</em> Création d’un site web informatif dans le cadre du BUT Informatique.</p>
+			<img src="../images/logo.png" alt="Logo de l'IUT">
+		</footer>
+
+		<script>
+			function scrollToCategory(id) {
+				if (id) {
+					const section = document.getElementById(id);
+					section.scrollIntoView({ behavior: 'smooth' });
+				}
+			}
+		</script>
+	</body>
+</html>
